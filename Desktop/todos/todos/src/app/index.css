@@ -1,0 +1,143 @@
+.container {
+  background-color: #f4f4f6;
+  height: 100vw;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.main {
+  width: 377px;
+  /* overflow: auto; */
+  border: 10px solid white;
+  background-color: white;
+  display: flex;
+  align-items: center;
+  border-radius: 15px;
+  flex-direction: column;
+  box-shadow: 0px 6px 32px 0px rgb(178, 176, 176);
+}
+.small {
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-height: 230px;
+}
+
+.hello {
+  color: black;
+  font-size: 20px;
+  justify-content: center;
+  display: flex;
+  align-items: start;
+}
+.big {
+  display: flex;
+  gap: 6px;
+}
+.text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+}
+.task {
+  width: 280px;
+  height: 40px;
+  display: flex;
+  justify-content: end;
+  align-items: end;
+  border: solid #e4e4e7;
+  border-radius: 8px;
+}
+.task::placeholder {
+  padding-left: 10px;
+}
+.plus {
+  width: 59px;
+  height: 40px;
+  color: #f9f9f9;
+  border: solid #4e81ee;
+  background-color: #4e81ee;
+  border-radius: 5px;
+}
+.huge {
+  display: flex;
+  gap: 6px;
+  width: 100%;
+}
+.thre {
+  height: 32px;
+  width: 38px;
+  border: solid #f3f4f6;
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  color: black;
+}
+.second {
+  height: 32px;
+  width: 60px;
+  border: solid #f3f4f6;
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  color: black;
+}
+.third {
+  height: 32px;
+  width: 87px;
+  border: solid #f3f4f6;
+  background-color: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 5px;
+  color: black;
+}
+.text2 {
+  color: #717683;
+  display: flex;
+  justify-content: center;
+}
+.text3 {
+  color: #717683;
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+}
+.first {
+  width: 300px;
+  min-height: fit-content;
+  border: 3px solid white;
+}
+.todo {
+  width: 320px;
+  min-height: 62px;
+  background-color: #f3f4f6;
+
+  /* overflow-y: scroll; */
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border-radius: 4px;
+}
+.button {
+  width: 67px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  background-color: #fcf2f2;
+  color: #dd514c;
+}
+.type {
+  width: 20px;
+  height: 20px;
+}
