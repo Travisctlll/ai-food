@@ -17,16 +17,13 @@ export const Analysis = () => {
     formData.append("file", image);
 
     try {
-      const res = await fetch(
-        "https://api-inference.huggingface.co/models/black-forest-labs/FLUX.2-dev",
-        {
-          method: "POST",
-          headers: {
-            Authorization: "Bearer YOUR_HF_API_KEY",
-          },
-          body: formData,
-        }
-      );
+      const res = await fetch("https://huggingface.co/docs", {
+        method: "POST",
+        headers: {
+          Authorization: "Bearer YOUR_HF_API_KEY",
+        },
+        body: formData,
+      });
 
       const data = await res.json();
 
