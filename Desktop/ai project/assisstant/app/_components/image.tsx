@@ -30,11 +30,11 @@ export const Analysis = () => {
 
       const data = await res.json();
 
-      const label = data?.[0]?.label || "Could not detect";
+      const label = data?.[0]?.label || "naa cn ajillahgv";
       setResult(label);
     } catch (err) {
       console.error(err);
-      setResult("Error recognizing image");
+      setResult("zurag ajillahgv");
     } finally {
       setLoading(false);
     }
@@ -58,7 +58,7 @@ export const Analysis = () => {
         <input
           type="file"
           className="w-full h-10 border rounded-[10px] px-2"
-          accept="image/*"
+          accept="image"
           onChange={(e) => setImage(e.target.files?.[0] || null)}
         />
         {image && (
@@ -86,9 +86,7 @@ export const Analysis = () => {
         <p className="text-[#71717A] text-sm">
           First, upload your image to recognize the ingredients.
         </p>
-        {result && (
-          <p className="text-[#111] font-semibold mt-2">Detected: {result}</p>
-        )}
+        {result && <p className="text-[#111] font-semibold mt-2">{result}</p>}
       </div>
     </div>
   );
